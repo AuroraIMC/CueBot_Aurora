@@ -1,0 +1,58 @@
+# ---------------------------------
+# Archivos de Python
+# ---------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Archivos de configuración locales
+*.env
+.env.*
+
+# Paquetes instalados
+site-packages/
+
+# Archivos de logs
+*.log
+
+# Archivos de base de datos locales
+*.sqlite3
+*.db
+
+# Compilados / builds
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Archivos de cache
+.cache/
+*.cache
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Configuración de IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Carpetas para datos o modelos (ajusta según tu proyecto)
+models/
+data/
+outputs/
